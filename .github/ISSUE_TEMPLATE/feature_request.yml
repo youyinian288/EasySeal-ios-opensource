@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a new seal template, PDF capability, or localization improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Describe the workflow or regional stamp requirement you want to support.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this feature working.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References / Mockups
+      description: Optional examples, dimensions (mm), or sketches (do not upload confidential seals or contracts).

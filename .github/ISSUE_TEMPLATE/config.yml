@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: App Store Official Release
+    url: https://apps.apple.com/app/id1539241240
+    about: Download EasySeal directly on iPhone, iPad, or Mac without building from source.
+  - name: EasySeal Web Open-Source
+    url: https://github.com/youyinian288/easy-seal-opensource
+    about: Browser-local electronic seal maker, PDF signer, and MCP / Agent Skill.
