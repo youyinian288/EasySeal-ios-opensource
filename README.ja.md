@@ -4,7 +4,7 @@
 
 **100% ローカル・オフライン動作の iOS / iPadOS / Mac Catalyst 電子印鑑作成 & PDF 押印・手書き署名アプリ（GPL-3.0 オープンソース）**
 
-[简体中文](README.md) | [English](README.en.md) | **日本語**
+[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
 
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/jp/app/id1539241240)
 [![iOS Build Check](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml/badge.svg)](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml)
