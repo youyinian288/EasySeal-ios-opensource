@@ -1,0 +1,60 @@
+{
+  "originHash": "66b3e32bcfa0cf52b0c78ac017a58f270777c9688cad9aa1709bcfd114643557",
+  "pins": [
+    {
+      "identity": "activityview",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/shaps80/ActivityView.git",
+      "state": {
+        "revision": "bf14a36514b87dec96b04cd446157765f79ec02c",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "identity": "ascollectionview",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apptekstudios/ASCollectionView",
+      "state": {
+        "revision": "4550cd5b5cfc3f437f8ff838939c6be21edfe992",
+        "version": "1.7.1"
+      }
+    },
+    {
+      "identity": "differencekit",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/ra1028/DifferenceKit",
+      "state": {
+        "revision": "14c66681e12a38b81045f44c6c29724a0d4b0e72",
+        "version": "1.1.5"
+      }
+    },
+    {
+      "identity": "pathtext",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/zhxf2012/PathText",
+      "state": {
+        "revision": "4b5e1680c0b935f97fc4b9fdc94ac9d3c8f0d30d",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "identity": "sfsafesymbols",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/piknotech/SFSafeSymbols",
+      "state": {
+        "revision": "31a99db357f2b839a18ab598c4aa87a741bd6009",
+        "version": "1.2.0"
+      }
+    },
+    {
+      "identity": "xfverticallabel",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/zhxf2012/XFVerticalLabel",
+      "state": {
+        "branch": "master",
+        "revision": "e80d364a4112b92d48a423e53df0038b1166c829"
+      }
+    }
+  ],
+  "version": 3
+}

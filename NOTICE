@@ -1,0 +1,36 @@
+# EasySeal Licensing & Third-Party Notices
+
+## 1. Dual Licensing & Trademark Notice
+
+- **Source Code**: Licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE).
+- **Commercial Distribution**: The copyright holder retains the right to distribute commercial builds of EasySeal (电子公章大师) on the Apple App Store under separate commercial terms.
+- **Trademarks & Branding**: The names "EasySeal" and "电子公章大师", along with the app icon assets and App Store branding materials, are reserved. Forks or redistributed builds must not misrepresent themselves as the official App Store release.
+
+---
+
+## 2. Open-Source Edition Notes
+
+- All core seal creation, PDF stamping, cross-page stamping, handwritten signature, document scanning, and local Wi-Fi transfer features are enabled without in-app purchase gating.
+- Stamp/signature background removal in the open-source edition uses a pure classical morphological background-illumination & chromaticity matting algorithm (`SealImageExtraction.swift`), with no third-party or proprietary ML model weights bundled.
+
+---
+
+## 3. Built-in Font Attribution
+
+- **ebas927.ttf** (`EasySeal/Resources/Fonts/ebas927.ttf`)
+  - Source: CNS11643 中文標準交換碼全字庫「全字庫說文解字」(Ministry of Digital Affairs, Taiwan)
+  - License: Taiwan Open Government Data License v1.0 (政府資料開放授權條款第 1 版, OGDL-Taiwan-1.0, compatible with CC BY 4.0)
+  - Usage: Bundled for offline seal-script (小篆) glyph rendering inside EasySeal.
+
+---
+
+## 4. Third-Party Swift Package Dependencies
+
+| Package | Repository | Version / Revision | License |
+|---|---|---|---|
+| ActivityView | https://github.com/shaps80/ActivityView.git | 1.0.0 | MIT |
+| ASCollectionView | https://github.com/apptekstudios/ASCollectionView | 1.7.1 | MIT |
+| DifferenceKit | https://github.com/ra1028/DifferenceKit | 1.1.5 | MIT |
+| PathText | https://github.com/zhxf2012/PathText | 0.1.0 | MIT |
+| SFSafeSymbols | https://github.com/piknotech/SFSafeSymbols | 1.2.0 | MIT |
+| XFVerticalLabel | https://github.com/zhxf2012/XFVerticalLabel | `master` (`e80d364`) | MIT |

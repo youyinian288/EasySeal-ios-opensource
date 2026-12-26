@@ -1,0 +1,350 @@
+"Saving..." = "保存中…";
+
+/* 
+  Localizable.strings
+  EasySeal
+
+  Copyright © EasySeal Contributors. Licensed under GPL-3.0.
+*/
+
+"General" = "通用";
+
+"Main title" = "主标题";
+
+"Subtitle" = "副标题";
+
+"Serial number" = "编号";
+
+"Date" = "日期" ;
+
+"Detail" = "附文";
+
+"Loading..." = "加载中...";
+
+"Content" = "内容" ;
+
+"Please input some content" = "请输入内容" ;
+
+"Font size" = "字体大小" ;
+
+"Word space" = "字间距" ;
+
+"Line space" = "行间距" ;
+
+"Position" = "位置" ;
+
+"Save" = "保存" ;
+
+"Font" = "字体" ;
+
+"Color" = "颜色" ;
+
+"Border Width" = "边框宽度" ;
+
+"Icon size" = "图案大小" ;
+
+"Choose Font" = "选择字体" ;
+
+"Seals" = "印章" ;
+
+"Files" = "文档" ;
+
+"Make Seal" = "制作印章" ;
+
+"Choose Seal" = "选择印章" ;
+
+"My Seals" = "我的印章" ;
+ 
+"Choose seal style" = "选择印章样式" ;
+
+"Are you sure to delete it" = "确定要删除这枚印章吗？";
+"Are you sure to delete this PDF" = "确定要删除这份 PDF 吗？";
+
+"It can not be restored after delete" = "删除后无法还原" ;
+
+"Choose File" = "选择文档" ;
+
+"Import File" = "导入文件" ;
+
+"Unlock all functions" = "解锁所有功能" ;
+
+"Restore" = "恢复购买"; 
+
+"Now you can use all functions!" = "您现在可以使用全部功能！";
+
+"Restore Successful" = "恢复购买成功";
+"Your previous purchases have been restored." = "已恢复您之前的购买记录。";
+"Purchase Failed" =  "购买失败";
+"We were unable to complete your purchase. Please try again." = "无法完成购买，请重试。";
+
+"Restore Failed" = "恢复购买失败";
+"We couldn't find any previous purchases to restore." = "未找到可恢复的过往购买记录。";
+
+"Retry" = "重试";
+"Close" = "关闭";
+"Privacy policy" = "隐私政策";
+"Manage subscriptions" = "管理订阅";
+"No active purchase" = "未找到有效的高级版权益。";
+
+/* Chinese seal samples */
+"超级酷炫科技有限公司" = "超级酷炫科技有限公司";
+"合同专用章" = "合同专用章";
+"某某某" = "某某某";
+"电话:1234567890102" = "电话:1234567890102";
+"超级酷炫科技有限公司财务专用章" = "超级酷炫科技有限公司财务专用章";
+"某某某印" = "某某某印";
+"检" = "检";
+"作废" = "作废";
+"合格" = "合格";
+"质检员" = "质检员";
+"不合格" = "不合格";
+"发票专用章" = "发票专用章";
+
+"Preview language" = "预览语言";
+"Follow system" = "跟随系统";
+
+"Seal department" = "部门";
+"Seal signer" = "姓名";
+
+"Unable to open PDF" = "无法打开 PDF";
+
+"PDF files must be 50 MB or smaller." = "PDF 文件不能超过 50 MB。";
+
+"Add seal" = "添加印章";
+"Select a seal to adjust it" = "选择印章后可调整";
+"Drag the seal to move it; use the controls to resize or remove it." = "拖动印章调整位置，使用下方按钮缩放或移除。";
+"Share" = "分享";
+"Edit seal" = "编辑印章";
+
+"Unlock more with VIP" = "解锁更多会员权益";
+"VIP benefits" = "会员权益";
+"Share stamps and documents" = "分享印章和文件";
+"Create more stamps" = "创建更多印章";
+"Access unavailable after purchase" = "购买后权益暂不可用，请尝试恢复购买";
+"Lifetime member" = "永久会员";
+"VIP member active" = "VIP 会员有效";
+"View membership" = "查看会员";
+
+"Carving style" = "印文样式";
+"Yang (Red text)" = "朱文";
+"Yin (White text)" = "白文";
+"Frame style" = "边框样式";
+"Standard frame" = "标准";
+"Outer border" = "细外框";
+"Classical grid" = "古印界格";
+"Distressed ink" = "印泥做旧质感";
+"Seal script fallback notice" = "「%@」未收录于《说文解字》小篆字库，已自动以传统字体补全。";
+"Font Credits" = "字体声明";
+"CNS11643 Shuowen Attribution" = "内置小篆字体采用 CNS11643 中文标准交换码全字库「全字库说文解字」（依政府资料开放授权条款第 1 版使用）。";
+
+/* PDF import and stamping */
+"Enlarge seal" = "放大印章";
+"Shrink seal" = "缩小印章";
+"Remove seal" = "移除印章";
+"Importing..." = "正在导入…";
+"Import failed" = "导入失败";
+"Unable to complete" = "无法完成操作";
+"Please try again." = "请重试。";
+"The PDF could not be opened or copied. Check that it is not password protected and that storage is available." = "无法打开或复制该 PDF 文件，请确认文件未加密且设备存储空间充足。";
+"The PDF could not be saved. Check available storage and try again." = "无法保存 PDF 文件，请检查设备存储空间后重试。";
+"The PDF or seal could not be opened." = "无法打开该 PDF 文件或印章。";
+"The seal has an invalid size." = "印章尺寸无效。";
+
+"Import Seal" = "导入印章";
+"Choose Photo" = "从相册选择";
+"Choose Image File" = "从文件选择";
+"Remove background" = "智能去背景（印章 / 签名）";
+"Original" = "原色";
+"Ink color" = "印迹颜色";
+"Ink density" = "笔迹浓淡";
+"Crop" = "裁剪";
+"Reset" = "重置";
+"Drag a rectangle around the seal." = "在图片上拖动，框选印章。";
+"Seal Preview" = "印章预览";
+"No seal or signature found. Try cropping or turn off background removal." = "未检测到印章或手写签名。请尝试裁剪，或关闭去背景。";
+"The image could not be opened." = "无法打开此图片。";
+"The seal could not be saved." = "无法保存印章。";
+"You can save up to three seals without unlocking all functions." = "解锁全部功能前最多可保存三个印章。";
+
+/* 骑缝章 / 手写签名 / 扫描文件 */
+"Cross-page Seal" = "骑缝章";
+"Handwritten Signature" = "手写签名";
+"More" = "更多";
+"A cross-page seal needs a PDF with at least two pages." = "骑缝章需要至少两页的 PDF。";
+"The cross-page seal could not be created. Try another seal." = "无法生成骑缝章，请换一个印章再试。";
+"Drag up or down to move the whole cross-page seal." = "上下拖动可整体移动骑缝章。";
+"Sign inside the box with your finger or Apple Pencil." = "用手指或 Apple Pencil 在框内签名。";
+"Stroke width" = "笔画粗细";
+"Undo" = "撤销";
+"Clear" = "清空";
+"Done" = "完成";
+"Scan Document" = "扫描文件";
+"Scan" = "扫描件";
+"Cross-page seals across every page" = "一键加盖骑缝章，覆盖每一页";
+"Handwritten signatures on PDFs" = "在 PDF 上手写签名";
+
+/* 永久买断 (Pro_Feature) */
+"Lifetime Unlock" = "永久解锁";
+"One-time purchase. Permanent access, no subscription." = "一次买断，永久有效，无需订阅。";
+"Unlock Forever for %@" = "%@ 永久解锁";
+"Unlock Forever" = "永久解锁";
+"Product unavailable" = "商品信息暂不可用";
+"Terms of use" = "使用条款";
+"Unlock now" = "立即解锁";
+"Purchase is pending approval." = "购买等待批准中。";
+
+
+"Table fields" = "表格字段";
+"Today" = "今天";
+"Add row" = "添加行";
+"Company Logo" = "公司 Logo";
+"Choose Logo" = "选择左侧 Logo";
+"Remove Logo" = "移除 Logo";
+"Match ink color" = "匹配印泥颜色";
+"Logo width" = "Logo 宽度";
+"Double outer ring" = "双外圈（香港公司章）";
+"Serial number +1" = "流水号 +1";
+"Auto-increment on PDF" = "PDF 盖章自动递增流水号";
+"Western date" = "西历";
+"Reiwa short" = "和历 (令%@.x.x)";
+"Reiwa full" = "和历 (令和%@年)";
+"Label colon format" = "%@：";
+"EasySeal VIP" = "印章制作 VIP";
+"VIP" = "VIP";
+"Font.heitiSC" = "黑体";
+"Font.kaitiSC" = "楷体";
+"Font.songtiSC" = "宋体";
+"Font.libianSC" = "隶变";
+"Font.yuantiSC" = "圆体";
+"Font.yapiSC" = "雅痞";
+"Font.songtiTC" = "繁体宋体";
+"Font.pingfangTC" = "繁体苹方";
+"Font.mincho" = "日文明朝体";
+"Font.hiraginoSans" = "日文角黑体";
+"Font.maruGothic" = "日文圆黑体";
+"Font.koreanGothic" = "韩文黑体";
+"Font.koreanMyeongjo" = "韩文明朝体";
+"Font.sealScript" = "小篆";
+"Black" = "黑色";
+"Blue" = "蓝色";
+"Red" = "红色";
+"SignaturePad.title" = "手写签名";
+"SaveError.unsupportedUserUnit" = "此 PDF 使用了非标准页面缩放单位（UserUnit），当前无法无损保存。为避免破坏页面尺寸，原文件未被修改。";
+"SaveError.serialUpdateFailed" = "PDF 已保存成功，但流水号印章的下次编号未能写入磁盘，请检查印章编号后再继续盖章。";
+"SaveError.sealSaveFailedTitle" = "保存失败";
+"SaveError.sealSaveFailed" = "未能保存印章，请检查设备存储空间后重试。";
+
+"Hijri date" = "伊斯兰历";
+"Font.geezaPro" = "Geeza Pro（阿拉伯语官方体）";
+"Font.damascus" = "Damascus（阿拉伯语现代体）";
+"Font.alNile" = "Al Nile（阿拉伯语经典体）";
+"Font.diwanMishafi" = "Diwan Mishafi（阿拉伯语书法体）";
+
+"Dual calendar" = "公历 + 伊斯兰历";
+"Eastern numerals" = "东阿拉伯数字 (٠١٢٣)";
+"Western numerals" = "西阿拉伯数字 (0123)";
+"Swap arcs" = "对调上下弧";
+"Separator" = "分隔符";
+"Top arc" = "上弧文字";
+"Bottom arc" = "下弧文字";
+"Center" = "中心内容";
+
+/* Bilingual seals, custom center logo, and special borders */
+"Center icon" = "中心图案";
+"Center icon none" = "无";
+"Center icon star" = "五角星";
+"Center icon logo" = "自定义 Logo";
+"Center icon crown" = "皇冠";
+"Choose Logo" = "选择 Logo";
+"Change Logo" = "更换 Logo";
+"Match seal color" = "跟随印章颜色";
+"Border style" = "外框样式";
+"Border standard" = "标准圆";
+"Border double" = "双外圈";
+"Border scalloped" = "波浪花边";
+"Border serrated" = "锯齿徽章";
+"Border star ring" = "星环花边";
+"Border octagon" = "八角异形";
+"Banner style" = "横幅样式";
+"Banner none" = "无";
+"Banner horizontal" = "水平横幅";
+"Banner tilted" = "倾斜横幅";
+"Outer English" = "外圈英文";
+"Inner Chinese" = "内圈中文";
+"Banner text" = "横幅文字";
+
+/* Advanced DIY stamp customization */
+"Center icon shield" = "认证盾牌";
+"Center icon globe" = "地球外贸";
+"Center icon gear" = "齿轮制造";
+"Center icon scale" = "法务天平";
+"Import Logo File" = "文件导入";
+"Circular crop" = "圆形裁切";
+"Logo threshold" = "去白底阈值";
+"Outline text" = "空心描边字";
+"Distressed intensity" = "做旧强度";
+"Stamp tilt" = "整体倾角";
+"Bilingual dual-ring" = "中英文双环模式";
+"Inner ring size" = "内环大小";
+"Swap outer & inner" = "内外圈文字互换";
+"Border hexagon" = "六边形";
+"Border diamond" = "菱形";
+"Border shield" = "盾牌徽章";
+"Border teeth count" = "花边/齿数";
+"Banner double line" = "双线空心";
+"Banner solid fill" = "实心反白";
+"Banner borderless" = "无框纯字";
+"Banner angle" = "横幅倾角";
+
+/* P0 & P1 Feedback Upgrades */
+"Distressed wear" = "磨损程度";
+"Distressed scratch" = "划痕程度";
+"Distressed smudge" = "污渍程度";
+"Art motif" = "国风纹饰";
+"Art motif none" = "无";
+"Art motif bamboo" = "竹叶";
+"Art motif plum" = "梅花";
+"Art motif cloud" = "祥云";
+"Art motif wave" = "海浪";
+"Organic stone frame" = "不规则古石印边";
+"Quick stamp" = "盖章";
+"Wi-Fi Transfer" = "Wi-Fi 传文件";
+"Draft badge" = "草稿";
+"Feedback title" = "反馈标题";
+"Feedback title placeholder" = "简要概括建议或问题（选填）";
+"Feedback details" = "详细描述";
+"Draft auto-saved" = "自动保存草稿";
+"Feedback body placeholder" = "请描述您的建议或遇到的问题。即使中途切换界面或去截图，文字和图片都会自动保存。";
+"Feedback screenshots" = "参考截图";
+"Add screenshots" = "添加截图（最多 6 张）";
+"Send feedback" = "发送反馈";
+"Copy feedback text" = "复制反馈内容";
+"Copied feedback" = "已复制到剪贴板";
+"Clear draft" = "清空草稿";
+"Open URL in computer browser" = "请在电脑浏览器中输入以下地址";
+"Copy address" = "复制地址";
+"Address copied" = "地址已复制";
+"Starting Wi-Fi server..." = "正在启动 Wi-Fi 传输服务...";
+"WiFi not connected" = "请先连接 Wi-Fi 网络";
+"WiFi server ready" = "传输服务已就绪";
+"WiFi server failed" = "局域网服务启动失败";
+"WiFi tips title" = "温馨提示";
+"WiFi tip 1" = "1. 请确保手机与电脑连接同一个 Wi-Fi 网络";
+"WiFi tip 2" = "2. 传输文件期间请保持本页面处于打开状态";
+"WiFi tip 3" = "3. 可在电脑浏览器中上传 PDF/印章，或下载已盖章文件与印章";
+"Start transfer" = "开启传输";
+"Stop transfer" = "停止传输";
+"Signatures" = "签名";
+"Create signature" = "手写签名";
+"Import signature" = "导入签名";
+"Export signature" = "导出透明签名";
+"Add to document" = "签入 PDF 文档";
+"Search files" = "搜索文件名称";
+"Search signatures" = "搜索签名";
+"Save to library" = "保存到签名库（下次直接复用）";
+"No saved signatures" = "还没有保存的手写签名";
+"Saved signatures" = "已保存的签名";
+"Draw new signature" = "手写新签名";
+
+"Seal size" = "印章尺寸";
+"Reset 1:1 size" = "恢复 1:1 实际尺寸";

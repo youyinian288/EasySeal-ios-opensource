@@ -1,0 +1,9 @@
+/* 
+  InfoPlist.strings
+  EasySeal
+
+  Copyright © EasySeal Contributors. Licensed under GPL-3.0.
+*/
+
+CFBundleDisplayName = "印章制作";
+NSCameraUsageDescription = "需要使用相机扫描纸质文件生成 PDF。";

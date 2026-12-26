@@ -1,0 +1,27 @@
+name: iOS Build Check
+
+on:
+  push:
+    branches: [ main, open-source ]
+  pull_request:
+    branches: [ main, open-source ]
+
+jobs:
+  build:
+    name: Build EasySeal & UI Tests (iOS Simulator)
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build EasySeal for testing
+        run: |
+          xcodebuild build-for-testing \
+            -project EasySeal.xcodeproj \
+            -scheme EasySeal \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO

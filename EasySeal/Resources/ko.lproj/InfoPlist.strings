@@ -1,0 +1,2 @@
+CFBundleDisplayName = "도장 만들기";
+NSCameraUsageDescription = "종이 문서를 스캔해 PDF로 만드는 데 카메라를 사용합니다.";

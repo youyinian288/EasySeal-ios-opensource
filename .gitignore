@@ -1,0 +1,20 @@
+# Xcode build artifacts & user state
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Signing & secrets
+*.p8
+*.cer
+*.p12
+*.mobileprovision
+
+# SwiftPM
+.swiftpm/
+
+# macOS
+.DS_Store

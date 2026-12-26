@@ -1,0 +1,2 @@
+CFBundleDisplayName = "EasySeal";
+NSCameraUsageDescription = "EasySeal uses the camera to scan paper documents into PDFs.";

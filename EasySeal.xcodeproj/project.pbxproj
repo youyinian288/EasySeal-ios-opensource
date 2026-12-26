@@ -1,0 +1,980 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 52;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		83116EFC25456B210079E948 /* FileCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83116EFB25456B210079E948 /* FileCell.swift */; };
+		831337EF24C8631F0002D4E6 /* UIKitExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831337EE24C8631F0002D4E6 /* UIKitExtensions.swift */; };
+		834EA51724D821580080323A /* AnySeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 834EA51624D821580080323A /* AnySeal.swift */; };
+		834EA51924D8FF630080323A /* XFComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 834EA51824D8FF630080323A /* XFComponent.swift */; };
+		8358436C25563346000ECEBD /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 8358436E25563346000ECEBD /* Localizable.strings */; };
+		8358437225563353000ECEBD /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 8358437425563353000ECEBD /* InfoPlist.strings */; };
+		8371BD9124E63A2B00306CE6 /* PathText in Frameworks */ = {isa = PBXBuildFile; productRef = 8371BD9024E63A2B00306CE6 /* PathText */; };
+		8371BD9324E756B400306CE6 /* SealEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8371BD9224E756B400306CE6 /* SealEditView.swift */; };
+		8371BD9624E7BD0100306CE6 /* TextEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8371BD9524E7BD0100306CE6 /* TextEditView.swift */; };
+		8371BD9824E7FB5E00306CE6 /* AttributedLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8371BD9724E7FB5E00306CE6 /* AttributedLabel.swift */; };
+		8376F7122500E12800827886 /* XFCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F7112500E12800827886 /* XFCollectionView.swift */; };
+		8376F7142501BF2800827886 /* SealCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F7132501BF2800827886 /* SealCell.swift */; };
+		8376F71E2503365600827886 /* RectSealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F71D2503365600827886 /* RectSealView.swift */; };
+		8376F72025036D0D00827886 /* TriangleSealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F71F25036D0D00827886 /* TriangleSealView.swift */; };
+		8376F72425036E8000827886 /* SquareSealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F72325036E8000827886 /* SquareSealView.swift */; };
+		8376F72625036FA400827886 /* CustomSealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F72525036FA400827886 /* CustomSealView.swift */; };
+		8376F72925037A1000827886 /* SealType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F72825037A1000827886 /* SealType.swift */; };
+		8376F72B25037A7300827886 /* RoundSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F72A25037A7300827886 /* RoundSeal.swift */; };
+		8376F72D25037ADC00827886 /* EllipseSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F72C25037ADC00827886 /* EllipseSeal.swift */; };
+		8376F72F25037D7200827886 /* TriangleSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F72E25037D7200827886 /* TriangleSeal.swift */; };
+		8376F73125037DA700827886 /* SquareSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F73025037DA700827886 /* SquareSeal.swift */; };
+		8376F73325037DD200827886 /* RectSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F73225037DD200827886 /* RectSeal.swift */; };
+		8376F73525037DF600827886 /* CustomSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F73425037DF600827886 /* CustomSeal.swift */; };
+		8376F73725037E2D00827886 /* ImportSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F73625037E2D00827886 /* ImportSeal.swift */; };
+		8378A9BF24CC0963003F2265 /* ESTabContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8378A9BE24CC0963003F2265 /* ESTabContentView.swift */; };
+		8378A9C424CC0E19003F2265 /* ESDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8378A9C324CC0E19003F2265 /* ESDataManager.swift */; };
+		8378A9C624CC1812003F2265 /* SealListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8378A9C524CC1812003F2265 /* SealListView.swift */; };
+		8378A9CB24CC4212003F2265 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8378A9CA24CC4212003F2265 /* DocumentPicker.swift */; };
+		838527AD2535932A00BAC42D /* SealPDFAnnotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 838527AC2535932A00BAC42D /* SealPDFAnnotation.swift */; };
+		838527B025359DE500BAC42D /* FileSignView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 838527AF25359DE500BAC42D /* FileSignView.swift */; };
+		8398977B24CEAD39006BF48B /* SealTypeSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8398977A24CEAD39006BF48B /* SealTypeSelectView.swift */; };
+		839B8E282510B0ED00A15919 /* XFVerticalLabel in Frameworks */ = {isa = PBXBuildFile; productRef = 839B8E272510B0ED00A15919 /* XFVerticalLabel */; };
+		839FEE5824E0DE2000236B88 /* SealShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 839FEE5724E0DE2000236B88 /* SealShape.swift */; };
+		83A743F625C65C9100259D83 /* EasySealUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A743F525C65C9100259D83 /* EasySealUITests.swift */; };
+		83A7B72A24ECAC3400886AFF /* GeneralConfigView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A7B72924ECAC3400886AFF /* GeneralConfigView.swift */; };
+		83A7B72C24ECB75500886AFF /* ColorPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A7B72B24ECB75500886AFF /* ColorPicker.swift */; };
+		83BC51D7253ACA61004214C6 /* SFSafeSymbols in Frameworks */ = {isa = PBXBuildFile; productRef = 83BC51D6253ACA61004214C6 /* SFSafeSymbols */; };
+		83BC669A251752D800AD7C94 /* SealDemos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8376F7422507154400827886 /* SealDemos.swift */; };
+		83C33A8724F5F5710024A264 /* DownloadableFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C33A8524F5F5710024A264 /* DownloadableFont.swift */; };
+		83C33A9224F642700024A264 /* XFFontPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C33A9124F642700024A264 /* XFFontPicker.swift */; };
+		83C33A9724F79F650024A264 /* SwiftUISnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C33A9624F79F650024A264 /* SwiftUISnapshot.swift */; };
+		83C33A9A24F9DDB80024A264 /* RoundSealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C33A9924F9DDB80024A264 /* RoundSealView.swift */; };
+		83C33A9C24F9EF6B0024A264 /* PickedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C33A9B24F9EF6B0024A264 /* PickedImage.swift */; };
+		83C68A4F24D1446A00841AA9 /* XFSettingUtil.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C68A4E24D1446A00841AA9 /* XFSettingUtil.swift */; };
+		83CCAA9F24D794DD004A9A70 /* ASCollectionView in Frameworks */ = {isa = PBXBuildFile; productRef = 83CCAA9E24D794DD004A9A70 /* ASCollectionView */; };
+		83CCAAA124D7B46C004A9A70 /* RoundRectButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83CCAAA024D7B46C004A9A70 /* RoundRectButtonStyle.swift */; };
+		83D98A5C24C67D6A00636129 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D98A5B24C67D6A00636129 /* AppDelegate.swift */; };
+		83D98A5E24C67D6A00636129 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D98A5D24C67D6A00636129 /* SceneDelegate.swift */; };
+		83D98A6224C67D6B00636129 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 83D98A6124C67D6B00636129 /* Assets.xcassets */; };
+		83D98A6824C67D6B00636129 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 83D98A6624C67D6B00636129 /* LaunchScreen.storyboard */; };
+		83E2F0F82556E29B006D590C /* XFCommonLocalizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 83E2F0EB2556E29A006D590C /* XFCommonLocalizable.strings */; };
+		83EDAB1724D6B52700C42BB3 /* PDFFileItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83EDAB1624D6B52700C42BB3 /* PDFFileItem.swift */; };
+		83EF787D25008C6D000A1068 /* EllipseSealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83EF787C25008C6D000A1068 /* EllipseSealView.swift */; };
+		83F7E73424CD08B400EE8C32 /* DocumentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E73324CD08B400EE8C32 /* DocumentListView.swift */; };
+		83F7E73624CD0FD000EE8C32 /* SealItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E73524CD0FD000EE8C32 /* SealItem.swift */; };
+		83F7E73824CD141500EE8C32 /* SealDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E73724CD141500EE8C32 /* SealDetailView.swift */; };
+		83F7E73A24CD1D4400EE8C32 /* FileBasedItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E73924CD1D4400EE8C32 /* FileBasedItem.swift */; };
+		83F7E73C24CD1DCC00EE8C32 /* FileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E73B24CD1DCC00EE8C32 /* FileDetailView.swift */; };
+		83F7E73E24CD21DE00EE8C32 /* SettingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E73D24CD21DE00EE8C32 /* SettingView.swift */; };
+		83F7E76024CD232500EE8C32 /* PDFFileViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E75F24CD232500EE8C32 /* PDFFileViewer.swift */; };
+		83F7E76724CD661500EE8C32 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F7E76624CD661500EE8C32 /* ImagePicker.swift */; };
+		83F902EA25E2A9C000917163 /* ActivityView in Frameworks */ = {isa = PBXBuildFile; productRef = 83F902E925E2A9C000917163 /* ActivityView */; };
+		AC8C56030000000000000001 /* SealImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8C56030000000000000002 /* SealImportView.swift */; };
+		AC8C56030000000000000003 /* SealImageExtraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8C56030000000000000004 /* SealImageExtraction.swift */; };
+		AC8C56040000000000000001 /* CrossPageSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8C56040000000000000002 /* CrossPageSeal.swift */; };
+		AC8C56050000000000000001 /* SignaturePadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8C56050000000000000002 /* SignaturePadView.swift */; };
+		AC8C56060000000000000001 /* DocumentScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8C56060000000000000002 /* DocumentScanner.swift */; };
+		AE0011110000000000000002 /* ebas927.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AE0011110000000000000001 /* ebas927.ttf */; };
+		AE0011110000000000000004 /* SealScriptSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0011110000000000000003 /* SealScriptSupport.swift */; };
+		AE0011110000000000000006 /* SealArtStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0011110000000000000005 /* SealArtStyle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		83A743F825C65C9100259D83 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83D98A5024C67D6900636129 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83D98A5724C67D6A00636129;
+			remoteInfo = EasySeal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		83116EFB25456B210079E948 /* FileCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCell.swift; sourceTree = "<group>"; };
+		831337EE24C8631F0002D4E6 /* UIKitExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitExtensions.swift; sourceTree = "<group>"; };
+		834EA51624D821580080323A /* AnySeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnySeal.swift; sourceTree = "<group>"; };
+		834EA51824D8FF630080323A /* XFComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XFComponent.swift; sourceTree = "<group>"; };
+		835843702556334A000ECEBD /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		835843712556334B000ECEBD /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		8358437625563359000ECEBD /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		8358437725563359000ECEBD /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		8371BD9224E756B400306CE6 /* SealEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealEditView.swift; sourceTree = "<group>"; };
+		8371BD9524E7BD0100306CE6 /* TextEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextEditView.swift; sourceTree = "<group>"; };
+		8371BD9724E7FB5E00306CE6 /* AttributedLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributedLabel.swift; sourceTree = "<group>"; };
+		8376F7112500E12800827886 /* XFCollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XFCollectionView.swift; sourceTree = "<group>"; };
+		8376F7132501BF2800827886 /* SealCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealCell.swift; sourceTree = "<group>"; };
+		8376F71D2503365600827886 /* RectSealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RectSealView.swift; sourceTree = "<group>"; };
+		8376F71F25036D0D00827886 /* TriangleSealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriangleSealView.swift; sourceTree = "<group>"; };
+		8376F72325036E8000827886 /* SquareSealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquareSealView.swift; sourceTree = "<group>"; };
+		8376F72525036FA400827886 /* CustomSealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSealView.swift; sourceTree = "<group>"; };
+		8376F72825037A1000827886 /* SealType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealType.swift; sourceTree = "<group>"; };
+		8376F72A25037A7300827886 /* RoundSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundSeal.swift; sourceTree = "<group>"; };
+		8376F72C25037ADC00827886 /* EllipseSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EllipseSeal.swift; sourceTree = "<group>"; };
+		8376F72E25037D7200827886 /* TriangleSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriangleSeal.swift; sourceTree = "<group>"; };
+		8376F73025037DA700827886 /* SquareSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquareSeal.swift; sourceTree = "<group>"; };
+		8376F73225037DD200827886 /* RectSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RectSeal.swift; sourceTree = "<group>"; };
+		8376F73425037DF600827886 /* CustomSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSeal.swift; sourceTree = "<group>"; };
+		8376F73625037E2D00827886 /* ImportSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportSeal.swift; sourceTree = "<group>"; };
+		8376F7422507154400827886 /* SealDemos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealDemos.swift; sourceTree = "<group>"; };
+		8378A9BE24CC0963003F2265 /* ESTabContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESTabContentView.swift; sourceTree = "<group>"; };
+		8378A9C324CC0E19003F2265 /* ESDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESDataManager.swift; sourceTree = "<group>"; };
+		8378A9C524CC1812003F2265 /* SealListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealListView.swift; sourceTree = "<group>"; };
+		8378A9CA24CC4212003F2265 /* DocumentPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPicker.swift; sourceTree = "<group>"; };
+		838527AC2535932A00BAC42D /* SealPDFAnnotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealPDFAnnotation.swift; sourceTree = "<group>"; };
+		838527AF25359DE500BAC42D /* FileSignView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSignView.swift; sourceTree = "<group>"; };
+		8398977A24CEAD39006BF48B /* SealTypeSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealTypeSelectView.swift; sourceTree = "<group>"; };
+		839FEE5724E0DE2000236B88 /* SealShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealShape.swift; sourceTree = "<group>"; };
+		83A743E725C65A6100259D83 /* fastlane */ = {isa = PBXFileReference; lastKnownFileType = folder; path = fastlane; sourceTree = "<group>"; };
+		83A743F325C65C9100259D83 /* EasySealUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EasySealUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		83A743F525C65C9100259D83 /* EasySealUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EasySealUITests.swift; sourceTree = "<group>"; };
+		83A743F725C65C9100259D83 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		83A7B72924ECAC3400886AFF /* GeneralConfigView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralConfigView.swift; sourceTree = "<group>"; };
+		83A7B72B24ECB75500886AFF /* ColorPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPicker.swift; sourceTree = "<group>"; };
+		83C33A8524F5F5710024A264 /* DownloadableFont.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadableFont.swift; sourceTree = "<group>"; };
+		83C33A9124F642700024A264 /* XFFontPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XFFontPicker.swift; sourceTree = "<group>"; };
+		83C33A9624F79F650024A264 /* SwiftUISnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUISnapshot.swift; sourceTree = "<group>"; };
+		83C33A9924F9DDB80024A264 /* RoundSealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundSealView.swift; sourceTree = "<group>"; };
+		83C33A9B24F9EF6B0024A264 /* PickedImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickedImage.swift; sourceTree = "<group>"; };
+		83C68A4E24D1446A00841AA9 /* XFSettingUtil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XFSettingUtil.swift; sourceTree = "<group>"; };
+		83CCAAA024D7B46C004A9A70 /* RoundRectButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundRectButtonStyle.swift; sourceTree = "<group>"; };
+		83D98A5824C67D6A00636129 /* EasySeal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EasySeal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83D98A5B24C67D6A00636129 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		83D98A5D24C67D6A00636129 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		83D98A6124C67D6B00636129 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		83D98A6724C67D6B00636129 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		83D98A6924C67D6B00636129 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		83D98A7124C67DEA00636129 /* EasySeal.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EasySeal.entitlements; sourceTree = "<group>"; };
+		83E2F0ED2556E29A006D590C /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/XFCommonLocalizable.strings"; sourceTree = "<group>"; };
+		83E2F0EE2556E29A006D590C /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/XFCommonLocalizable.strings; sourceTree = "<group>"; };
+		83E2F0F32556E29A006D590C /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/XFCommonLocalizable.strings; sourceTree = "<group>"; };
+		83E2F0F42556E29A006D590C /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/XFCommonLocalizable.strings"; sourceTree = "<group>"; };
+		83EDAB1624D6B52700C42BB3 /* PDFFileItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFFileItem.swift; sourceTree = "<group>"; };
+		83EF787C25008C6D000A1068 /* EllipseSealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EllipseSealView.swift; sourceTree = "<group>"; };
+		83F7E73324CD08B400EE8C32 /* DocumentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentListView.swift; sourceTree = "<group>"; };
+		83F7E73524CD0FD000EE8C32 /* SealItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealItem.swift; sourceTree = "<group>"; };
+		83F7E73724CD141500EE8C32 /* SealDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealDetailView.swift; sourceTree = "<group>"; };
+		83F7E73924CD1D4400EE8C32 /* FileBasedItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileBasedItem.swift; sourceTree = "<group>"; };
+		83F7E73B24CD1DCC00EE8C32 /* FileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileDetailView.swift; sourceTree = "<group>"; };
+		83F7E73D24CD21DE00EE8C32 /* SettingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingView.swift; sourceTree = "<group>"; };
+		83F7E75F24CD232500EE8C32 /* PDFFileViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFFileViewer.swift; sourceTree = "<group>"; };
+		83F7E76624CD661500EE8C32 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		AC0011110000000000000001 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AC0011110000000000000002 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AC0011110000000000000003 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AC0011110000000000000004 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AC0011110000000000000005 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AC0011110000000000000006 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AC0011110000000000000007 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/XFCommonLocalizable.strings; sourceTree = "<group>"; };
+		AC0011110000000000000008 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AC0011110000000000000009 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AC001111000000000000000A /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AC001111000000000000000B /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AC001111000000000000000C /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/XFCommonLocalizable.strings; sourceTree = "<group>"; };
+		AC001111000000000000000D /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/XFCommonLocalizable.strings; sourceTree = "<group>"; };
+		AC001111000000000000000E /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AC001111000000000000000F /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AC0011110000000000000010 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/XFCommonLocalizable.strings; sourceTree = "<group>"; };
+		AC8C56030000000000000002 /* SealImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealImportView.swift; sourceTree = "<group>"; };
+		AC8C56030000000000000004 /* SealImageExtraction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealImageExtraction.swift; sourceTree = "<group>"; };
+		AC8C56040000000000000002 /* CrossPageSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrossPageSeal.swift; sourceTree = "<group>"; };
+		AC8C56050000000000000002 /* SignaturePadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignaturePadView.swift; sourceTree = "<group>"; };
+		AC8C56060000000000000002 /* DocumentScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScanner.swift; sourceTree = "<group>"; };
+		AE0011110000000000000001 /* ebas927.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = ebas927.ttf; path = Fonts/ebas927.ttf; sourceTree = "<group>"; };
+		AE0011110000000000000003 /* SealScriptSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealScriptSupport.swift; sourceTree = "<group>"; };
+		AE0011110000000000000005 /* SealArtStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SealArtStyle.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		83A743F025C65C9100259D83 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D98A5524C67D6A00636129 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83CCAA9F24D794DD004A9A70 /* ASCollectionView in Frameworks */,
+				83BC51D7253ACA61004214C6 /* SFSafeSymbols in Frameworks */,
+				8371BD9124E63A2B00306CE6 /* PathText in Frameworks */,
+				839B8E282510B0ED00A15919 /* XFVerticalLabel in Frameworks */,
+				83F902EA25E2A9C000917163 /* ActivityView in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		41430C111E4DA93D10186911 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8369F45724E925580024D556 /* SealEditView */ = {
+			isa = PBXGroup;
+			children = (
+				8371BD9524E7BD0100306CE6 /* TextEditView.swift */,
+				8371BD9224E756B400306CE6 /* SealEditView.swift */,
+				83A7B72924ECAC3400886AFF /* GeneralConfigView.swift */,
+				83A7B72B24ECB75500886AFF /* ColorPicker.swift */,
+				83C33A9B24F9EF6B0024A264 /* PickedImage.swift */,
+				83C33A9124F642700024A264 /* XFFontPicker.swift */,
+			);
+			path = SealEditView;
+			sourceTree = "<group>";
+		};
+		8376F727250378F000827886 /* SealType */ = {
+			isa = PBXGroup;
+			children = (
+				834EA51624D821580080323A /* AnySeal.swift */,
+				8376F72825037A1000827886 /* SealType.swift */,
+				8376F72A25037A7300827886 /* RoundSeal.swift */,
+				8376F72C25037ADC00827886 /* EllipseSeal.swift */,
+				8376F72E25037D7200827886 /* TriangleSeal.swift */,
+				8376F73025037DA700827886 /* SquareSeal.swift */,
+				8376F73225037DD200827886 /* RectSeal.swift */,
+				8376F73425037DF600827886 /* CustomSeal.swift */,
+				AC8C56030000000000000004 /* SealImageExtraction.swift */,
+				8376F73625037E2D00827886 /* ImportSeal.swift */,
+			);
+			path = SealType;
+			sourceTree = "<group>";
+		};
+		8378A9C024CC0DD9003F2265 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				83C33A9824F9DD930024A264 /* SealView */,
+				8369F45724E925580024D556 /* SealEditView */,
+				8378A9BE24CC0963003F2265 /* ESTabContentView.swift */,
+				AC8C56030000000000000002 /* SealImportView.swift */,
+				AC8C56050000000000000002 /* SignaturePadView.swift */,
+				AC8C56040000000000000002 /* CrossPageSeal.swift */,
+				8378A9C524CC1812003F2265 /* SealListView.swift */,
+				8376F7132501BF2800827886 /* SealCell.swift */,
+				8398977A24CEAD39006BF48B /* SealTypeSelectView.swift */,
+				83F7E73724CD141500EE8C32 /* SealDetailView.swift */,
+				83F7E73324CD08B400EE8C32 /* DocumentListView.swift */,
+				83116EFB25456B210079E948 /* FileCell.swift */,
+				83F7E73B24CD1DCC00EE8C32 /* FileDetailView.swift */,
+				838527AF25359DE500BAC42D /* FileSignView.swift */,
+				83F7E75F24CD232500EE8C32 /* PDFFileViewer.swift */,
+				83F7E73D24CD21DE00EE8C32 /* SettingView.swift */,
+				8376F7112500E12800827886 /* XFCollectionView.swift */,
+				838527AC2535932A00BAC42D /* SealPDFAnnotation.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8378A9C124CC0DE8003F2265 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				83E2F0EA2556E29A006D590C /* Resources */,
+				83C33A8224F5F50B0024A264 /* FontManager */,
+				834EA51824D8FF630080323A /* XFComponent.swift */,
+				83C68A4E24D1446A00841AA9 /* XFSettingUtil.swift */,
+				831337EE24C8631F0002D4E6 /* UIKitExtensions.swift */,
+				83F7E76624CD661500EE8C32 /* ImagePicker.swift */,
+				8378A9CA24CC4212003F2265 /* DocumentPicker.swift */,
+				AC8C56060000000000000002 /* DocumentScanner.swift */,
+				83CCAAA024D7B46C004A9A70 /* RoundRectButtonStyle.swift */,
+				8371BD9724E7FB5E00306CE6 /* AttributedLabel.swift */,
+				83C33A9624F79F650024A264 /* SwiftUISnapshot.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		8378A9C224CC0DFC003F2265 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				8376F727250378F000827886 /* SealType */,
+				8378A9C324CC0E19003F2265 /* ESDataManager.swift */,
+				8376F7422507154400827886 /* SealDemos.swift */,
+				83F7E73924CD1D4400EE8C32 /* FileBasedItem.swift */,
+				83F7E73524CD0FD000EE8C32 /* SealItem.swift */,
+				839FEE5724E0DE2000236B88 /* SealShape.swift */,
+				83EDAB1624D6B52700C42BB3 /* PDFFileItem.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		83A743F425C65C9100259D83 /* EasySealUITests */ = {
+			isa = PBXGroup;
+			children = (
+				83A743F525C65C9100259D83 /* EasySealUITests.swift */,
+				83A743F725C65C9100259D83 /* Info.plist */,
+			);
+			path = EasySealUITests;
+			sourceTree = "<group>";
+		};
+		83C33A8224F5F50B0024A264 /* FontManager */ = {
+			isa = PBXGroup;
+			children = (
+				83C33A8524F5F5710024A264 /* DownloadableFont.swift */,
+				AE0011110000000000000003 /* SealScriptSupport.swift */,
+			);
+			path = FontManager;
+			sourceTree = "<group>";
+		};
+		83C33A9824F9DD930024A264 /* SealView */ = {
+			isa = PBXGroup;
+			children = (
+				83C33A9924F9DDB80024A264 /* RoundSealView.swift */,
+				83EF787C25008C6D000A1068 /* EllipseSealView.swift */,
+				8376F71D2503365600827886 /* RectSealView.swift */,
+				8376F71F25036D0D00827886 /* TriangleSealView.swift */,
+				8376F72325036E8000827886 /* SquareSealView.swift */,
+				8376F72525036FA400827886 /* CustomSealView.swift */,
+				AE0011110000000000000005 /* SealArtStyle.swift */,
+			);
+			path = SealView;
+			sourceTree = "<group>";
+		};
+		83D98A4F24C67D6900636129 = {
+			isa = PBXGroup;
+			children = (
+				83A743E725C65A6100259D83 /* fastlane */,
+				83D98A5A24C67D6A00636129 /* EasySeal */,
+				83A743F425C65C9100259D83 /* EasySealUITests */,
+				83D98A5924C67D6A00636129 /* Products */,
+				41430C111E4DA93D10186911 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		83D98A5924C67D6A00636129 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83D98A5824C67D6A00636129 /* EasySeal.app */,
+				83A743F325C65C9100259D83 /* EasySealUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83D98A5A24C67D6A00636129 /* EasySeal */ = {
+			isa = PBXGroup;
+			children = (
+				83D98A7124C67DEA00636129 /* EasySeal.entitlements */,
+				83D98A6F24C67D7F00636129 /* Classes */,
+				83D98A7024C67D8F00636129 /* Resources */,
+			);
+			path = EasySeal;
+			sourceTree = "<group>";
+		};
+		83D98A6F24C67D7F00636129 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				83D98A5B24C67D6A00636129 /* AppDelegate.swift */,
+				83D98A5D24C67D6A00636129 /* SceneDelegate.swift */,
+				8378A9C124CC0DE8003F2265 /* Common */,
+				8378A9C224CC0DFC003F2265 /* Data */,
+				8378A9C024CC0DD9003F2265 /* Views */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		83D98A7024C67D8F00636129 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AE0011110000000000000001 /* ebas927.ttf */,
+				83D98A6124C67D6B00636129 /* Assets.xcassets */,
+				83D98A6624C67D6B00636129 /* LaunchScreen.storyboard */,
+				83D98A6924C67D6B00636129 /* Info.plist */,
+				8358436E25563346000ECEBD /* Localizable.strings */,
+				8358437425563353000ECEBD /* InfoPlist.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		83E2F0EA2556E29A006D590C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				83E2F0EB2556E29A006D590C /* XFCommonLocalizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		83A743F225C65C9100259D83 /* EasySealUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83A743FA25C65C9100259D83 /* Build configuration list for PBXNativeTarget "EasySealUITests" */;
+			buildPhases = (
+				83A743EF25C65C9100259D83 /* Sources */,
+				83A743F025C65C9100259D83 /* Frameworks */,
+				83A743F125C65C9100259D83 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83A743F925C65C9100259D83 /* PBXTargetDependency */,
+			);
+			name = EasySealUITests;
+			productName = EasySealUITests;
+			productReference = 83A743F325C65C9100259D83 /* EasySealUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		83D98A5724C67D6A00636129 /* EasySeal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83D98A6C24C67D6B00636129 /* Build configuration list for PBXNativeTarget "EasySeal" */;
+			buildPhases = (
+				83D98A5424C67D6A00636129 /* Sources */,
+				83D98A5524C67D6A00636129 /* Frameworks */,
+				83D98A5624C67D6A00636129 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EasySeal;
+			packageProductDependencies = (
+				83CCAA9E24D794DD004A9A70 /* ASCollectionView */,
+				8371BD9024E63A2B00306CE6 /* PathText */,
+				839B8E272510B0ED00A15919 /* XFVerticalLabel */,
+				83BC51D6253ACA61004214C6 /* SFSafeSymbols */,
+				83F902E925E2A9C000917163 /* ActivityView */,
+			);
+			productName = EasySeal;
+			productReference = 83D98A5824C67D6A00636129 /* EasySeal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83D98A5024C67D6900636129 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1230;
+				LastUpgradeCheck = 1200;
+				ORGANIZATIONNAME = EasySeal;
+				TargetAttributes = {
+					83A743F225C65C9100259D83 = {
+						CreatedOnToolsVersion = 12.3;
+						TestTargetID = 83D98A5724C67D6A00636129;
+					};
+					83D98A5724C67D6A00636129 = {
+						CreatedOnToolsVersion = 11.5;
+					};
+				};
+			};
+			buildConfigurationList = 83D98A5324C67D6900636129 /* Build configuration list for PBXProject "EasySeal" */;
+			compatibilityVersion = "Xcode 11.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+				"zh-Hant",
+				ja,
+				ko,
+				de,
+				fr,
+				ar,
+			);
+			mainGroup = 83D98A4F24C67D6900636129;
+			packageReferences = (
+				83CCAA9D24D794DD004A9A70 /* XCRemoteSwiftPackageReference "ASCollectionView" */,
+				8371BD8F24E63A2B00306CE6 /* XCRemoteSwiftPackageReference "PathText" */,
+				839B8E262510B0ED00A15919 /* XCRemoteSwiftPackageReference "XFVerticalLabel" */,
+				83BC51D5253ACA61004214C6 /* XCRemoteSwiftPackageReference "SFSafeSymbols" */,
+				83F902E825E2A9C000917163 /* XCRemoteSwiftPackageReference "ActivityView" */,
+			);
+			productRefGroup = 83D98A5924C67D6A00636129 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				83D98A5724C67D6A00636129 /* EasySeal */,
+				83A743F225C65C9100259D83 /* EasySealUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		83A743F125C65C9100259D83 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D98A5624C67D6A00636129 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D98A6824C67D6B00636129 /* LaunchScreen.storyboard in Resources */,
+				8358436C25563346000ECEBD /* Localizable.strings in Resources */,
+				8358437225563353000ECEBD /* InfoPlist.strings in Resources */,
+				83E2F0F82556E29B006D590C /* XFCommonLocalizable.strings in Resources */,
+				83D98A6224C67D6B00636129 /* Assets.xcassets in Resources */,
+				AE0011110000000000000002 /* ebas927.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		83A743EF25C65C9100259D83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83A743F625C65C9100259D83 /* EasySealUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D98A5424C67D6A00636129 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8376F72025036D0D00827886 /* TriangleSealView.swift in Sources */,
+				8376F72625036FA400827886 /* CustomSealView.swift in Sources */,
+				834EA51724D821580080323A /* AnySeal.swift in Sources */,
+				8376F72F25037D7200827886 /* TriangleSeal.swift in Sources */,
+				838527B025359DE500BAC42D /* FileSignView.swift in Sources */,
+				83F7E73C24CD1DCC00EE8C32 /* FileDetailView.swift in Sources */,
+				83C33A8724F5F5710024A264 /* DownloadableFont.swift in Sources */,
+				8376F72425036E8000827886 /* SquareSealView.swift in Sources */,
+				8376F7122500E12800827886 /* XFCollectionView.swift in Sources */,
+				83A7B72A24ECAC3400886AFF /* GeneralConfigView.swift in Sources */,
+				83116EFC25456B210079E948 /* FileCell.swift in Sources */,
+				83F7E73424CD08B400EE8C32 /* DocumentListView.swift in Sources */,
+				83F7E73824CD141500EE8C32 /* SealDetailView.swift in Sources */,
+				8376F73525037DF600827886 /* CustomSeal.swift in Sources */,
+				8398977B24CEAD39006BF48B /* SealTypeSelectView.swift in Sources */,
+				8376F72D25037ADC00827886 /* EllipseSeal.swift in Sources */,
+				83F7E76724CD661500EE8C32 /* ImagePicker.swift in Sources */,
+				8376F7142501BF2800827886 /* SealCell.swift in Sources */,
+				839FEE5824E0DE2000236B88 /* SealShape.swift in Sources */,
+				83C68A4F24D1446A00841AA9 /* XFSettingUtil.swift in Sources */,
+				83F7E73E24CD21DE00EE8C32 /* SettingView.swift in Sources */,
+				83A7B72C24ECB75500886AFF /* ColorPicker.swift in Sources */,
+				83C33A9724F79F650024A264 /* SwiftUISnapshot.swift in Sources */,
+				8376F73325037DD200827886 /* RectSeal.swift in Sources */,
+				83F7E76024CD232500EE8C32 /* PDFFileViewer.swift in Sources */,
+				83F7E73624CD0FD000EE8C32 /* SealItem.swift in Sources */,
+				83C33A9224F642700024A264 /* XFFontPicker.swift in Sources */,
+				83D98A5C24C67D6A00636129 /* AppDelegate.swift in Sources */,
+				83EDAB1724D6B52700C42BB3 /* PDFFileItem.swift in Sources */,
+				8371BD9624E7BD0100306CE6 /* TextEditView.swift in Sources */,
+				8376F72925037A1000827886 /* SealType.swift in Sources */,
+				83EF787D25008C6D000A1068 /* EllipseSealView.swift in Sources */,
+				83BC669A251752D800AD7C94 /* SealDemos.swift in Sources */,
+				83F7E73A24CD1D4400EE8C32 /* FileBasedItem.swift in Sources */,
+				8376F73725037E2D00827886 /* ImportSeal.swift in Sources */,
+				8371BD9324E756B400306CE6 /* SealEditView.swift in Sources */,
+				8378A9BF24CC0963003F2265 /* ESTabContentView.swift in Sources */,
+				8371BD9824E7FB5E00306CE6 /* AttributedLabel.swift in Sources */,
+				83D98A5E24C67D6A00636129 /* SceneDelegate.swift in Sources */,
+				838527AD2535932A00BAC42D /* SealPDFAnnotation.swift in Sources */,
+				8378A9CB24CC4212003F2265 /* DocumentPicker.swift in Sources */,
+				AC8C56060000000000000001 /* DocumentScanner.swift in Sources */,
+				83CCAAA124D7B46C004A9A70 /* RoundRectButtonStyle.swift in Sources */,
+				83C33A9A24F9DDB80024A264 /* RoundSealView.swift in Sources */,
+				834EA51924D8FF630080323A /* XFComponent.swift in Sources */,
+				8376F71E2503365600827886 /* RectSealView.swift in Sources */,
+				8378A9C424CC0E19003F2265 /* ESDataManager.swift in Sources */,
+				AC8C56030000000000000001 /* SealImportView.swift in Sources */,
+				AC8C56050000000000000001 /* SignaturePadView.swift in Sources */,
+				AC8C56040000000000000001 /* CrossPageSeal.swift in Sources */,
+				AC8C56030000000000000003 /* SealImageExtraction.swift in Sources */,
+				8378A9C624CC1812003F2265 /* SealListView.swift in Sources */,
+				831337EF24C8631F0002D4E6 /* UIKitExtensions.swift in Sources */,
+				8376F73125037DA700827886 /* SquareSeal.swift in Sources */,
+				83C33A9C24F9EF6B0024A264 /* PickedImage.swift in Sources */,
+				8376F72B25037A7300827886 /* RoundSeal.swift in Sources */,
+				AE0011110000000000000004 /* SealScriptSupport.swift in Sources */,
+				AE0011110000000000000006 /* SealArtStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		83A743F925C65C9100259D83 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83D98A5724C67D6A00636129 /* EasySeal */;
+			targetProxy = 83A743F825C65C9100259D83 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8358436E25563346000ECEBD /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AC0011110000000000000005 /* en */,
+				AC0011110000000000000001 /* ja */,
+				AC0011110000000000000002 /* ko */,
+				AC0011110000000000000008 /* de */,
+				AC0011110000000000000009 /* fr */,
+				AC001111000000000000000E /* ar */,
+				835843702556334A000ECEBD /* zh-Hans */,
+				835843712556334B000ECEBD /* zh-Hant */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		8358437425563353000ECEBD /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AC0011110000000000000006 /* en */,
+				AC0011110000000000000003 /* ja */,
+				AC0011110000000000000004 /* ko */,
+				AC001111000000000000000A /* de */,
+				AC001111000000000000000B /* fr */,
+				AC001111000000000000000F /* ar */,
+				8358437625563359000ECEBD /* zh-Hans */,
+				8358437725563359000ECEBD /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		83D98A6624C67D6B00636129 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				83D98A6724C67D6B00636129 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		83E2F0EB2556E29A006D590C /* XFCommonLocalizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AC0011110000000000000007 /* en */,
+				83E2F0ED2556E29A006D590C /* zh-Hans */,
+				83E2F0EE2556E29A006D590C /* ja */,
+				83E2F0F32556E29A006D590C /* ko */,
+				83E2F0F42556E29A006D590C /* zh-Hant */,
+				AC001111000000000000000C /* de */,
+				AC001111000000000000000D /* fr */,
+				AC0011110000000000000010 /* ar */,
+			);
+			name = XFCommonLocalizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		83A743FB25C65C9100259D83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = EasySealUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.easyseal.EasySealUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = EasySeal;
+			};
+			name = Debug;
+		};
+		83A743FC25C65C9100259D83 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = EasySealUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.easyseal.EasySealUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = EasySeal;
+			};
+			name = Release;
+		};
+		83D98A6A24C67D6B00636129 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		83D98A6B24C67D6B00636129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		83D98A6D24C67D6B00636129 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = WarmSealIcon;
+				CODE_SIGN_ENTITLEMENTS = EasySeal/EasySeal.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.5.0;
+				DEVELOPMENT_TEAM = "";
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/EasySeal/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5.6;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.easyseal.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		83D98A6E24C67D6B00636129 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = WarmSealIcon;
+				CODE_SIGN_ENTITLEMENTS = EasySeal/EasySeal.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.5.0;
+				DEVELOPMENT_TEAM = "";
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/EasySeal/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5.6;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.easyseal.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		83A743FA25C65C9100259D83 /* Build configuration list for PBXNativeTarget "EasySealUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83A743FB25C65C9100259D83 /* Debug */,
+				83A743FC25C65C9100259D83 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83D98A5324C67D6900636129 /* Build configuration list for PBXProject "EasySeal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D98A6A24C67D6B00636129 /* Debug */,
+				83D98A6B24C67D6B00636129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83D98A6C24C67D6B00636129 /* Build configuration list for PBXNativeTarget "EasySeal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D98A6D24C67D6B00636129 /* Debug */,
+				83D98A6E24C67D6B00636129 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8371BD8F24E63A2B00306CE6 /* XCRemoteSwiftPackageReference "PathText" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/zhxf2012/PathText";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.0;
+			};
+		};
+		839B8E262510B0ED00A15919 /* XCRemoteSwiftPackageReference "XFVerticalLabel" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/zhxf2012/XFVerticalLabel";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		83BC51D5253ACA61004214C6 /* XCRemoteSwiftPackageReference "SFSafeSymbols" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/piknotech/SFSafeSymbols";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+		83CCAA9D24D794DD004A9A70 /* XCRemoteSwiftPackageReference "ASCollectionView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apptekstudios/ASCollectionView";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.7.1;
+			};
+		};
+		83F902E825E2A9C000917163 /* XCRemoteSwiftPackageReference "ActivityView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/shaps80/ActivityView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8371BD9024E63A2B00306CE6 /* PathText */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8371BD8F24E63A2B00306CE6 /* XCRemoteSwiftPackageReference "PathText" */;
+			productName = PathText;
+		};
+		839B8E272510B0ED00A15919 /* XFVerticalLabel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 839B8E262510B0ED00A15919 /* XCRemoteSwiftPackageReference "XFVerticalLabel" */;
+			productName = XFVerticalLabel;
+		};
+		83BC51D6253ACA61004214C6 /* SFSafeSymbols */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 83BC51D5253ACA61004214C6 /* XCRemoteSwiftPackageReference "SFSafeSymbols" */;
+			productName = SFSafeSymbols;
+		};
+		83CCAA9E24D794DD004A9A70 /* ASCollectionView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 83CCAA9D24D794DD004A9A70 /* XCRemoteSwiftPackageReference "ASCollectionView" */;
+			productName = ASCollectionView;
+		};
+		83F902E925E2A9C000917163 /* ActivityView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 83F902E825E2A9C000917163 /* XCRemoteSwiftPackageReference "ActivityView" */;
+			productName = ActivityView;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 83D98A5024C67D6900636129 /* Project object */;
+}

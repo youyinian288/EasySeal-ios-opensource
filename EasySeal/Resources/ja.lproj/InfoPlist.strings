@@ -1,0 +1,2 @@
+CFBundleDisplayName = "はんこ作成";
+NSCameraUsageDescription = "紙の書類をスキャンしてPDFにするためにカメラを使用します。";
