@@ -6,6 +6,7 @@
 
 [English](README.md) | **简体中文** | [日本語](README.ja.md)
 
+[![Web 在线版](https://img.shields.io/badge/Web%20在线版-seal.oncebench.com-CA2C1D?logo=googlechrome&logoColor=white)](https://seal.oncebench.com/)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id1539241240)
 [![iOS Build Check](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml/badge.svg)](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
@@ -256,6 +257,8 @@ xcodebuild build-for-testing \
 
 ## 相关项目与生态
 
+- **Easy Seal 免费在线网页版（100% 浏览器本地运行，Win/Mac 免安装）**：[https://seal.oncebench.com/](https://seal.oncebench.com/)
+  - [公司公章在线制作生成器（40/42mm）](https://seal.oncebench.com/templates/company-seal) · [PDF 本地盖章与骑缝章](https://seal.oncebench.com/pdf) · [红章抠图去底色](https://seal.oncebench.com/stamp-background-remover) · [公章标准尺寸对照表](https://seal.oncebench.com/guides/seal-size-guide) · [台灣公司大小章 & 香港印章](https://seal.oncebench.com/zh-tw/templates/taiwan-company-seal)
 - **EasySeal Web 开源版（浏览器本地运行 + MCP / Agent Skill）**：[youyinian288/easy-seal-opensource](https://github.com/youyinian288/easy-seal-opensource)
 - **EasySeal iOS / iPadOS / Mac 官方发行版**：[App Store](https://apps.apple.com/app/id1539241240)
 

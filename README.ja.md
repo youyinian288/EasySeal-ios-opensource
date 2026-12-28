@@ -6,6 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
 
+[![Web版（無料・ブラウザ完結）](https://img.shields.io/badge/Web%E7%89%88-seal.oncebench.com-CA2C1D?logo=googlechrome&logoColor=white)](https://seal.oncebench.com/ja)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/jp/app/id1539241240)
 [![iOS Build Check](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml/badge.svg)](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
@@ -65,7 +66,8 @@
 
 ご自身でビルドする手間なく、iPhone / iPad / Mac でそのまま利用してプロジェクトの継続開発を支援いただける場合は、App Store から公式版をダウンロードいただけます：
 
-👉 **[App Store で EasySeal をダウンロード](https://apps.apple.com/jp/app/id1539241240)**
+👉 **[App Store で EasySeal をダウンロード](https://apps.apple.com/jp/app/id1539241240)**  
+🌐 **[ブラウザ完結の無料 Web 版を使う（登録不要・サーバー非送信）](https://seal.oncebench.com/ja)** — [認印作成](https://seal.oncebench.com/ja/templates/mitomein) · [会社角印](https://seal.oncebench.com/ja/templates/kakuin) · [令和日付印](https://seal.oncebench.com/ja/templates/date-stamp) · [印鑑透過ツール](https://seal.oncebench.com/ja/stamp-background-remover) · [PDF 直接押印](https://seal.oncebench.com/ja/pdf)
 
 ---
 

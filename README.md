@@ -6,6 +6,7 @@
 
 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
+[![Web Online Version](https://img.shields.io/badge/Web%20Version-seal.oncebench.com-CA2C1D?logo=googlechrome&logoColor=white)](https://seal.oncebench.com/en)
 [![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/us/app/id1539241240)
 [![iOS Build Check](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml/badge.svg)](https://github.com/youyinian288/EasySeal-ios-opensource/actions/workflows/ios-build.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
@@ -71,7 +72,8 @@ See [SECURITY.md](SECURITY.md) for the full security policy.
 
 The open-source edition includes all core features unlocked (requires macOS + Xcode to build and sign). If you want instant installation, automatic updates, and on-device CoreML cutout enhancement while supporting ongoing development:
 
-👉 **[Download EasySeal on the App Store](https://apps.apple.com/us/app/id1539241240)**
+👉 **[Download EasySeal on the App Store](https://apps.apple.com/us/app/id1539241240)**  
+🌐 **[Try Easy Seal Web Version Free in Browser (Zero Uploads)](https://seal.oncebench.com/en)** — [Company Seal Maker](https://seal.oncebench.com/en/templates/company-seal) · [APPROVED/PAID Stamps](https://seal.oncebench.com/en/templates/dynamic-approval-stamp) · [Local PDF Stamper](https://seal.oncebench.com/en/pdf) · [Image & Logo to Stamp](https://seal.oncebench.com/en/stamp-background-remover) · [简体中文版](https://seal.oncebench.com/) · [繁體中文版](https://seal.oncebench.com/zh-tw) · [日本語版](https://seal.oncebench.com/ja)
 
 ---
 
