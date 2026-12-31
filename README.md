@@ -72,7 +72,7 @@ See [SECURITY.md](SECURITY.md) for the full security policy.
 
 The open-source edition includes all core features unlocked (requires macOS + Xcode to build and sign). If you want instant installation, automatic updates, and on-device CoreML cutout enhancement while supporting ongoing development:
 
-👉 **[Download EasySeal on the App Store](https://apps.apple.com/us/app/id1539241240)**  
+👉 **[Download EasySeal on the App Store](https://apps.apple.com/app/id1539241240)** — [US (English)](https://apps.apple.com/us/app/id1539241240) · [JP (日本語)](https://apps.apple.com/jp/app/id1539241240) · [CN (简体中文)](https://apps.apple.com/cn/app/id1539241240) · [TW (繁體中文)](https://apps.apple.com/tw/app/id1539241240) · [HK (香港)](https://apps.apple.com/hk/app/id1539241240) · [DE (Deutsch)](https://apps.apple.com/de/app/id1539241240) · [FR (Français)](https://apps.apple.com/fr/app/id1539241240) · [KR (한국어)](https://apps.apple.com/kr/app/id1539241240)  
 🌐 **[Try Easy Seal Web Version Free in Browser (Zero Uploads)](https://seal.oncebench.com/en)** — [Company Seal Maker](https://seal.oncebench.com/en/templates/company-seal) · [APPROVED/PAID Stamps](https://seal.oncebench.com/en/templates/dynamic-approval-stamp) · [Local PDF Stamper](https://seal.oncebench.com/en/pdf) · [Image & Logo to Stamp](https://seal.oncebench.com/en/stamp-background-remover) · [简体中文版](https://seal.oncebench.com/) · [繁體中文版](https://seal.oncebench.com/zh-tw) · [日本語版](https://seal.oncebench.com/ja)
 
 ---
@@ -130,8 +130,9 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for architecture details and [C
 
 ## Related Projects
 
-- **EasySeal Web (Browser-local + MCP / Agent Skill)**: [youyinian288/easy-seal-opensource](https://github.com/youyinian288/easy-seal-opensource)
-- **EasySeal on the App Store**: [apps.apple.com/us/app/id1539241240](https://apps.apple.com/us/app/id1539241240)
+- **Easy Seal Web (Browser-Local · Zero Uploads)**: [seal.oncebench.com](https://seal.oncebench.com/) ([English](https://seal.oncebench.com/en) · [日本語](https://seal.oncebench.com/ja) · [繁體中文](https://seal.oncebench.com/zh-tw) · [Company Seal](https://seal.oncebench.com/templates/company-seal) · [PDF Stamper](https://seal.oncebench.com/pdf))
+- **EasySeal Web Open Source (MIT + MCP / Agent Skill)**: [youyinian288/easy-seal-opensource](https://github.com/youyinian288/easy-seal-opensource)
+- **EasySeal on the App Store (iOS / iPadOS / Mac)**: [Global](https://apps.apple.com/app/id1539241240) · [US](https://apps.apple.com/us/app/id1539241240) · [JP](https://apps.apple.com/jp/app/id1539241240) · [CN](https://apps.apple.com/cn/app/id1539241240) · [TW](https://apps.apple.com/tw/app/id1539241240) · [HK](https://apps.apple.com/hk/app/id1539241240) · [DE](https://apps.apple.com/de/app/id1539241240) · [FR](https://apps.apple.com/fr/app/id1539241240) · [KR](https://apps.apple.com/kr/app/id1539241240)
 
 ---
 

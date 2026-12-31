@@ -156,7 +156,7 @@
 | 安装方式 | 需要 Mac + Xcode 自行签名安装 | App Store 一键安装、自动更新，支持 iPhone / iPad / Mac |
 | 支持项目持续维护 | 欢迎 Star / PR / Issue | 通过 App Store 订阅/买断支持持续迭代 |
 
-👉 **[前往 App Store 下载官方版](https://apps.apple.com/app/id1539241240)** · **[中国区](https://apps.apple.com/cn/app/id1539241240)** · **[English (US)](https://apps.apple.com/us/app/id1539241240)** · **[日本語 (JP)](https://apps.apple.com/jp/app/id1539241240)**
+👉 **[前往 App Store 下载官方版](https://apps.apple.com/app/id1539241240)** · **[中国区 (CN)](https://apps.apple.com/cn/app/id1539241240)** · **[美国区 (US)](https://apps.apple.com/us/app/id1539241240)** · **[日本区 (JP)](https://apps.apple.com/jp/app/id1539241240)** · **[台湾区 (TW)](https://apps.apple.com/tw/app/id1539241240)** · **[香港区 (HK)](https://apps.apple.com/hk/app/id1539241240)** · **[德国区 (DE)](https://apps.apple.com/de/app/id1539241240)** · **[法国区 (FR)](https://apps.apple.com/fr/app/id1539241240)** · **[韩国区 (KR)](https://apps.apple.com/kr/app/id1539241240)**
 
 ---
 
@@ -257,10 +257,10 @@ xcodebuild build-for-testing \
 
 ## 相关项目与生态
 
-- **Easy Seal 免费在线网页版（100% 浏览器本地运行，Win/Mac 免安装）**：[https://seal.oncebench.com/](https://seal.oncebench.com/)
+- **Easy Seal 免费在线网页版（100% 浏览器本地运行，Win/Mac 免安装）**：[https://seal.oncebench.com/](https://seal.oncebench.com/)（[English](https://seal.oncebench.com/en) · [繁體中文](https://seal.oncebench.com/zh-tw) · [日本語](https://seal.oncebench.com/ja)）
   - [公司公章在线制作生成器（40/42mm）](https://seal.oncebench.com/templates/company-seal) · [PDF 本地盖章与骑缝章](https://seal.oncebench.com/pdf) · [红章抠图去底色](https://seal.oncebench.com/stamp-background-remover) · [公章标准尺寸对照表](https://seal.oncebench.com/guides/seal-size-guide) · [台灣公司大小章 & 香港印章](https://seal.oncebench.com/zh-tw/templates/taiwan-company-seal)
 - **EasySeal Web 开源版（浏览器本地运行 + MCP / Agent Skill）**：[youyinian288/easy-seal-opensource](https://github.com/youyinian288/easy-seal-opensource)
-- **EasySeal iOS / iPadOS / Mac 官方发行版**：[App Store](https://apps.apple.com/app/id1539241240)
+- **EasySeal iOS / iPadOS / Mac 官方发行版（App Store 各区）**：[Global](https://apps.apple.com/app/id1539241240) · [CN](https://apps.apple.com/cn/app/id1539241240) · [US](https://apps.apple.com/us/app/id1539241240) · [JP](https://apps.apple.com/jp/app/id1539241240) · [TW](https://apps.apple.com/tw/app/id1539241240) · [HK](https://apps.apple.com/hk/app/id1539241240) · [DE](https://apps.apple.com/de/app/id1539241240) · [FR](https://apps.apple.com/fr/app/id1539241240) · [KR](https://apps.apple.com/kr/app/id1539241240)
 
 ---
 

@@ -66,8 +66,8 @@
 
 ご自身でビルドする手間なく、iPhone / iPad / Mac でそのまま利用してプロジェクトの継続開発を支援いただける場合は、App Store から公式版をダウンロードいただけます：
 
-👉 **[App Store で EasySeal をダウンロード](https://apps.apple.com/jp/app/id1539241240)**  
-🌐 **[ブラウザ完結の無料 Web 版を使う（登録不要・サーバー非送信）](https://seal.oncebench.com/ja)** — [認印作成](https://seal.oncebench.com/ja/templates/mitomein) · [会社角印](https://seal.oncebench.com/ja/templates/kakuin) · [令和日付印](https://seal.oncebench.com/ja/templates/date-stamp) · [印鑑透過ツール](https://seal.oncebench.com/ja/stamp-background-remover) · [PDF 直接押印](https://seal.oncebench.com/ja/pdf)
+👉 **[App Store で EasySeal をダウンロード](https://apps.apple.com/jp/app/id1539241240)**（[JP](https://apps.apple.com/jp/app/id1539241240) · [US](https://apps.apple.com/us/app/id1539241240) · [CN](https://apps.apple.com/cn/app/id1539241240) · [TW](https://apps.apple.com/tw/app/id1539241240) · [HK](https://apps.apple.com/hk/app/id1539241240) · [DE](https://apps.apple.com/de/app/id1539241240) · [FR](https://apps.apple.com/fr/app/id1539241240) · [KR](https://apps.apple.com/kr/app/id1539241240)）  
+🌐 **[ブラウザ完結の無料 Web 版を使う（登録不要・サーバー非送信）](https://seal.oncebench.com/ja)** — [認印作成](https://seal.oncebench.com/ja/templates/mitomein) · [会社角印](https://seal.oncebench.com/ja/templates/kakuin) · [令和日付印](https://seal.oncebench.com/ja/templates/date-stamp) · [印鑑透過ツール](https://seal.oncebench.com/ja/stamp-background-remover) · [PDF 直接押印](https://seal.oncebench.com/ja/pdf) · [English](https://seal.oncebench.com/en) · [简体中文](https://seal.oncebench.com/) · [繁體中文](https://seal.oncebench.com/zh-tw)
 
 ---
 
